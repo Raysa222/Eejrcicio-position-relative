@@ -1,0 +1,15 @@
+.caja-a{
+    background-color: #21adc0;
+    
+    position: absolute;
+    width: 200px;
+    height: 200px;
+}
+.caja-r{
+    background-color: #12df46;
+    top: 150px;
+    left: 150px;
+    position: relative;
+    width: 50px;
+    height: 50px;
+}
